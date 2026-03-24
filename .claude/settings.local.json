@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_todo.py -v)",
+      "Bash(python todo.py --help)",
+      "Bash(python todo.py add \"Buy groceries\" --priority high)",
+      "Bash(python todo.py list)",
+      "Bash(python todo.py delete 1)"
+    ]
+  }
+}
